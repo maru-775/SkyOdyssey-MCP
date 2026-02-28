@@ -1,0 +1,9 @@
+mcp>=1.2.0
+fast-flights
+primp
+protobuf
+selectolax
+playwright
+nest-asyncio
+pydantic>=2.0.0
+rich>=13.0.0
